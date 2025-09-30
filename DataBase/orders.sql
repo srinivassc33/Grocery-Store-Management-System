@@ -1,0 +1,4 @@
+SELECT * FROM gs.orders;
+ALTER TABLE gs.orders 
+MODIFY COLUMN order_id INT NOT NULL AUTO_INCREMENT;
+
